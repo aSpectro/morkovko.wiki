@@ -1,13 +1,13 @@
 # Мой любимый Храм
 
-* Об игре
-* Игровые ивенты
-* Отношения
-* Игровые бонусы
-* Магазин
-* Звезды
-* Герои
-* Прочее
+* [Об игре](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%BE%D0%B1-%D0%B8%D0%B3%D1%80%D0%B5)
+* [Игровые ивенты](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B8%D0%B2%D0%B5%D0%BD%D1%82%D1%8B)
+* [Отношения](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D1%8F)
+* [Игровые бонусы](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%B8%D0%B3%D1%80%D0%BE%D0%B2%D1%8B%D0%B5-%D0%B1%D0%BE%D0%BD%D1%83%D1%81%D1%8B)
+* [Магазин](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%BC%D0%B0%D0%B3%D0%B0%D0%B7%D0%B8%D0%BD)
+* [Звезды](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%B7%D0%B2%D0%B5%D0%B7%D0%B4%D1%8B)
+* [Герои](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%B3%D0%B5%D1%80%D0%BE%D0%B8)
+* [Прочее](https://github.com/aSpectro/morkovko/wiki/Morkovko-game-WIKI#%D0%BF%D1%80%D0%BE%D1%87%D0%B5%D0%B5)
 
 ## Об игре
 В игре нужно выращивать морковки. Морковка растет каждую минуту. Поливая морковку, можно ускорить ее рост, +5% к кол-ву морковки за каждый полив.
